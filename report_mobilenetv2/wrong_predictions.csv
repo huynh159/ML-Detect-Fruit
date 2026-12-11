@@ -1,0 +1,16 @@
+file,true,predicted,confidence
+test/apple/Image_5_jpg.rf.eab03f6326588cad96c940d68668954d.jpg,apple,bell pepper,0.2732
+test/apple/Image_8_jpg.rf.3b652d60e5265d658a26589ccd0dc2bc.jpg,apple,pomegranate,0.4204
+test/apple/Image_9_jpg.rf.8defaad898808d7bf065f919574343ad.jpg,apple,bell pepper,0.3856
+test/banana/Image_2_jpg.rf.84884288347f4b882d3d6a4563ec5578.jpg,banana,orange,0.2801
+test/capsicum/Image_9_jpg.rf.67c817513d1cfdd74d10ddc535ce1b64.jpg,bell pepper,chilli pepper,0.8464
+test/carrot/Image_4_png.rf.136f23f4c9faf0e615ef601442daab0a.jpg,carrot,orange,0.2124
+test/chilli pepper/Image_6_jpeg.rf.62aff9025b99ca36d9fc7df9b22f13cf.jpg,chilli pepper,bell pepper,0.5009
+test/eggplant/Image_9_jpg.rf.eebea51e8e47685c8ef6aee8f27a4d98.jpg,eggplant,tomato,0.5898
+test/mango/Image_5_jpg.rf.100f1b1ba8cc7917f26fcc97c277aefb.jpg,mango,potato,0.2562
+test/paprika/Image_5_jpg.rf.a3c8198cbb602eb5ff889fe4b3bb1604.jpg,paprika,bell pepper,0.6896
+test/paprika/Image_6_jpg.rf.e1210fde9880fb9125332518205e8219.jpg,paprika,bell pepper,0.7938
+test/pomegranate/Image_4_jpg.rf.dc9c00a9208c332421df884b476a26f0.jpg,pomegranate,apple,0.4781
+test/potato/Image_2_jpg.rf.33f9b34bc3141f1a0cafa6c02305c95b.jpg,potato,apple,0.4845
+test/potato/Image_8_jpg.rf.6b9dc77d201dbda3be16c176a421a60b.jpg,potato,apple,0.2067
+test/potato/Image_9_jpg.rf.d11636db62a11fb98b03bd0d0182f9d4.jpg,potato,sweetpotato,0.656

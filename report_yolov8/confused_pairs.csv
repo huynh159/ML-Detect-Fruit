@@ -1,0 +1,22 @@
+true,predicted,count
+apple,(không phát hiện),2
+potato,(không phát hiện),2
+mango,banana,2
+chilli pepper,paprika,2
+carrot,(không phát hiện),2
+banana,(không phát hiện),1
+apple,orange,1
+apple,onion,1
+apple,mango,1
+chilli pepper,bell pepper,1
+chilli pepper,peas,1
+eggplant,tomato,1
+bell pepper,chilli pepper,1
+lemon,chilli pepper,1
+onion,garlic,1
+paprika,bell pepper,1
+orange,lemon,1
+paprika,chilli pepper,1
+soy beans,potato,1
+spinach,lettuce,1
+tomato,(không phát hiện),1

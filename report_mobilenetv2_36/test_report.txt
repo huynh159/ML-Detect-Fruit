@@ -1,0 +1,68 @@
+{
+  "num_images": 326,
+  "num_classes_present": 35,
+  "no_tta": {
+    "accuracy": 0.8742331288343558,
+    "precision_macro": 0.9197077922077922,
+    "recall_macro": 0.8933455433455434,
+    "f1_macro": 0.8865753669889008,
+    "f1_weighted": 0.8759492673401295
+  },
+  "tta": {
+    "accuracy": 0.8742331288343558,
+    "precision_macro": 0.9197077922077922,
+    "recall_macro": 0.8933455433455434,
+    "f1_macro": 0.8865753669889008,
+    "f1_weighted": 0.8759492673401295
+  },
+  "top3_accuracy_tta": 0.9754601226993865,
+  "accuracy_merged_ambiguous_pairs_tta": 0.9601226993865031,
+  "merged_pairs": [
+    "corn/sweetcorn",
+    "chilli pepper/jalepeno",
+    "capsicum/bell pepper"
+  ],
+  "num_wrong_tta": 41
+}
+
+               precision    recall  f1-score   support
+
+        apple     0.7500    0.7500    0.7500         8
+       banana     1.0000    0.7500    0.8571         8
+     beetroot     1.0000    1.0000    1.0000         9
+  bell pepper     0.4375    0.8750    0.5833         8
+      cabbage     1.0000    1.0000    1.0000         9
+     capsicum     0.0000    0.0000    0.0000         7
+       carrot     1.0000    0.8750    0.9333         8
+  cauliflower     1.0000    1.0000    1.0000         9
+chilli pepper     1.0000    0.4615    0.6316        13
+         corn     1.0000    0.1111    0.2000        18
+     cucumber     1.0000    1.0000    1.0000         9
+     eggplant     1.0000    1.0000    1.0000        10
+       garlic     1.0000    1.0000    1.0000        10
+       ginger     1.0000    1.0000    1.0000         9
+       grapes     1.0000    1.0000    1.0000         9
+     jalepeno     0.5000    1.0000    0.6667         6
+         kiwi     1.0000    1.0000    1.0000        10
+        lemon     0.9091    1.0000    0.9524        10
+      lettuce     1.0000    1.0000    1.0000        10
+        mango     1.0000    1.0000    1.0000        10
+        onion     1.0000    1.0000    1.0000         9
+       orange     0.8182    1.0000    0.9000         9
+      paprika     1.0000    0.7778    0.8750         9
+         pear     1.0000    1.0000    1.0000         7
+         peas     1.0000    1.0000    1.0000        10
+    pineapple     1.0000    1.0000    1.0000        10
+  pomegranate     0.9000    1.0000    0.9474         9
+       potato     1.0000    0.6667    0.8000         9
+      raddish     1.0000    1.0000    1.0000         9
+    soy beans     1.0000    1.0000    1.0000        10
+      spinach     1.0000    1.0000    1.0000        10
+  sweetpotato     0.8750    1.0000    0.9333         7
+       tomato     1.0000    1.0000    1.0000         9
+       turnip     1.0000    1.0000    1.0000         9
+   watermelon     1.0000    1.0000    1.0000        10
+
+    micro avg     0.9194    0.8742    0.8962       326
+    macro avg     0.9197    0.8933    0.8866       326
+ weighted avg     0.9361    0.8742    0.8759       326

@@ -1,0 +1,177 @@
+{
+  "model": "yolov8s-detect",
+  "created": "2026-12-02T05:45:02",
+  "config": {
+    "task": "detect",
+    "model": "yolov8s",
+    "epochs": 100,
+    "imgsz": 640,
+    "batch": 16,
+    "patience": 25,
+    "conf": 0.25,
+    "seed": 42,
+    "cos_lr": true,
+    "close_mosaic": 15,
+    "pretrained": "COCO",
+    "merge_map": {
+      "sweetcorn": "corn",
+      "capsicum": "bell pepper",
+      "jalepeno": "chilli pepper"
+    }
+  },
+  "environment": {
+    "device": "Tesla T4",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.225"
+  },
+  "dataset": {
+    "root": "/kaggle/input/datasets/huynhlc/dataset-33fruit-yolo-v8/dataset_yolo33",
+    "num_classes": 33,
+    "classes": [
+      "apple",
+      "banana",
+      "beetroot",
+      "bell pepper",
+      "cabbage",
+      "carrot",
+      "cauliflower",
+      "chilli pepper",
+      "corn",
+      "cucumber",
+      "eggplant",
+      "garlic",
+      "ginger",
+      "grapes",
+      "kiwi",
+      "lemon",
+      "lettuce",
+      "mango",
+      "onion",
+      "orange",
+      "paprika",
+      "pear",
+      "peas",
+      "pineapple",
+      "pomegranate",
+      "potato",
+      "raddish",
+      "soy beans",
+      "spinach",
+      "sweetpotato",
+      "tomato",
+      "turnip",
+      "watermelon"
+    ],
+    "images": {
+      "train": 5300,
+      "valid": 319,
+      "test": 331
+    },
+    "objects": {
+      "train": 7134,
+      "valid": 345,
+      "test": 413
+    },
+    "bbox_only_objects": {
+      "train": 650,
+      "valid": 0,
+      "test": 25
+    }
+  },
+  "training": {
+    "epochs_run": 72,
+    "best_epoch": 47,
+    "train_time_min": 90.82,
+    "best_val": {
+      "metrics/precision(B)": 0.91228,
+      "metrics/recall(B)": 0.8352,
+      "metrics/mAP50(B)": 0.89107,
+      "metrics/mAP50-95(B)": 0.77804
+    }
+  },
+  "test_detection": {
+    "box_precision": 0.8952214922743492,
+    "box_recall": 0.8020479350351514,
+    "box_mAP50": 0.8459198972718927,
+    "box_mAP50_95": 0.7471015077830029,
+    "speed_ms_per_img": {
+      "preprocess": 0.8482049787992516,
+      "inference": 11.88903596058949,
+      "loss": 0.0007945636422267522,
+      "postprocess": 1.380987454544855
+    }
+  },
+  "test_classification": {
+    "num_images": 326,
+    "accuracy": 0.9202453987730062,
+    "precision_macro": 0.94914294459749,
+    "recall_macro": 0.9195463405989721,
+    "f1_macro": 0.9287724445846159,
+    "f1_weighted": 0.9281843728759058,
+    "num_no_detection": 8,
+    "num_wrong": 26,
+    "end_to_end_ms_per_img": 20.681370084530837,
+    "top_confused_pairs": [
+      {
+        "true": "apple",
+        "predicted": "(không phát hiện)",
+        "count": 2
+      },
+      {
+        "true": "potato",
+        "predicted": "(không phát hiện)",
+        "count": 2
+      },
+      {
+        "true": "mango",
+        "predicted": "banana",
+        "count": 2
+      },
+      {
+        "true": "chilli pepper",
+        "predicted": "paprika",
+        "count": 2
+      },
+      {
+        "true": "carrot",
+        "predicted": "(không phát hiện)",
+        "count": 2
+      },
+      {
+        "true": "banana",
+        "predicted": "(không phát hiện)",
+        "count": 1
+      },
+      {
+        "true": "apple",
+        "predicted": "orange",
+        "count": 1
+      },
+      {
+        "true": "apple",
+        "predicted": "onion",
+        "count": 1
+      },
+      {
+        "true": "apple",
+        "predicted": "mango",
+        "count": 1
+      },
+      {
+        "true": "chilli pepper",
+        "predicted": "bell pepper",
+        "count": 1
+      }
+    ]
+  },
+  "model_info": {
+    "params_M": 11.148,
+    "weights_file_MB": 22.55,
+    "imgsz": 640
+  },
+  "speed": {
+    "gpu_inference_ms_per_img": 11.88903596058949,
+    "gpu_end_to_end_ms_per_img": 20.681370084530837
+  }
+}

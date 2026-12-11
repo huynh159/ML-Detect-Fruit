@@ -1,0 +1,37 @@
+,train,valid,test
+apple,124,8,8
+banana,126,8,8
+beetroot,134,9,9
+bell pepper,154,8,8
+cabbage,138,9,9
+capsicum,134,7,7
+carrot,140,7,8
+cauliflower,128,9,9
+chilli pepper,142,7,13
+corn,144,10,18
+cucumber,144,9,9
+eggplant,138,10,10
+garlic,156,10,10
+ginger,118,9,9
+grapes,172,8,9
+jalepeno,148,9,6
+kiwi,162,10,10
+lemon,128,10,10
+lettuce,162,9,10
+mango,130,9,10
+onion,166,9,9
+orange,116,9,9
+paprika,142,9,9
+pear,158,7,7
+peas,172,10,10
+pineapple,180,10,10
+pomegranate,136,9,9
+potato,140,7,9
+raddish,134,10,9
+soy beans,170,10,10
+spinach,166,10,10
+sweetcorn,154,8,0
+sweetpotato,134,9,7
+tomato,174,9,9
+turnip,168,8,9
+watermelon,148,10,10

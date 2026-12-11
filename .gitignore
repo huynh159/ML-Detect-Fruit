@@ -1,0 +1,35 @@
+# ===== Dataset (quá nặng cho GitHub, ~300 MB mỗi bản) =====
+dataset/
+dataset_pbl4/
+dataset_mobilenetv2/
+dataset_yolo33/
+*.zip
+
+# ===== Kết quả train tạm của Ultralytics / Kaggle =====
+runs/
+wandb/
+*.cache
+yolov8*.pt
+!report_yolov8/best.pt
+
+# ===== Trọng số model =====
+# Các file best (~9–22 MB) đang được commit để người khác dùng lại.
+# Nếu không muốn đẩy, bỏ dấu # ở 3 dòng dưới:
+# *.pt
+# *.pth
+# *.onnx
+
+# ===== Python / Jupyter =====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# ===== Editor / hệ điều hành =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

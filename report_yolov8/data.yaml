@@ -1,0 +1,39 @@
+path: /kaggle/input/datasets/huynhlc/dataset-33fruit-yolo-v8/dataset_yolo33
+train: train/images
+val: valid/images
+test: test/images
+nc: 33
+names:
+  0: apple
+  1: banana
+  2: beetroot
+  3: bell pepper
+  4: cabbage
+  5: carrot
+  6: cauliflower
+  7: chilli pepper
+  8: corn
+  9: cucumber
+  10: eggplant
+  11: garlic
+  12: ginger
+  13: grapes
+  14: kiwi
+  15: lemon
+  16: lettuce
+  17: mango
+  18: onion
+  19: orange
+  20: paprika
+  21: pear
+  22: peas
+  23: pineapple
+  24: pomegranate
+  25: potato
+  26: raddish
+  27: soy beans
+  28: spinach
+  29: sweetpotato
+  30: tomato
+  31: turnip
+  32: watermelon

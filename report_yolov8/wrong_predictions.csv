@@ -1,0 +1,27 @@
+file,true,predicted,confidence
+Image_10_jpg.rf.ffff0215422673354833df1939baf670.jpg,lemon,chilli pepper,0.8242
+Image_2_jpg.rf.33f9b34bc3141f1a0cafa6c02305c95b.jpg,potato,(không phát hiện),0.0
+Image_2_jpg.rf.84884288347f4b882d3d6a4563ec5578.jpg,banana,(không phát hiện),0.0
+Image_3_jpg.rf.3372bb71a12c8554a87ca59b1f5cfa7a.jpg,chilli pepper,paprika,0.7294
+Image_3_jpg.rf.5d02f990522e5430754b8f91990c6de1.jpg,apple,onion,0.6216
+Image_3_jpg.rf.69d1b842463f9e56e2a9e4526546e2a1.jpg,carrot,(không phát hiện),0.0
+Image_4_jpg.rf.07d3aa112aabff8afe3b89d405163ce0.jpg,apple,(không phát hiện),0.0
+Image_4_jpg.rf.9b33e84069473a21ded6e2027a4f7d2b.jpg,onion,garlic,0.7682
+Image_4_png.rf.136f23f4c9faf0e615ef601442daab0a.jpg,carrot,(không phát hiện),0.0
+Image_5_jpg.rf.a3c8198cbb602eb5ff889fe4b3bb1604.jpg,paprika,bell pepper,0.9366
+Image_5_jpg.rf.eab03f6326588cad96c940d68668954d.jpg,apple,orange,0.4268
+Image_6_jpeg.rf.62aff9025b99ca36d9fc7df9b22f13cf.jpg,chilli pepper,paprika,0.8616
+Image_6_jpg.rf.4666c190ad19205c9c31634bc673868c.jpg,soy beans,potato,0.6321
+Image_6_jpg.rf.e1210fde9880fb9125332518205e8219.jpg,paprika,chilli pepper,0.6906
+Image_7_jpg.rf.127d4a0902f6a3cabc3fafba1d5c96e7.jpg,chilli pepper,bell pepper,0.962
+Image_7_jpg.rf.df6d8b4446dcb6e9cf3985176610c1e4.jpg,mango,banana,0.6068
+Image_8_jpg.rf.3b652d60e5265d658a26589ccd0dc2bc.jpg,apple,mango,0.7326
+Image_8_jpg.rf.40ee63383cf517dbd40e0792f3ca0d75.jpg,chilli pepper,peas,0.854
+Image_8_jpg.rf.6b9dc77d201dbda3be16c176a421a60b.jpg,potato,(không phát hiện),0.0
+Image_9_jpg.rf.67c817513d1cfdd74d10ddc535ce1b64.jpg,bell pepper,chilli pepper,0.9394
+Image_9_jpg.rf.86e7f55117967b8f25c274dd405e0a41.jpg,spinach,lettuce,0.6639
+Image_9_jpg.rf.8defaad898808d7bf065f919574343ad.jpg,apple,(không phát hiện),0.0
+Image_9_jpg.rf.93456f8ae8319f36b2134964d56da929.jpg,tomato,(không phát hiện),0.0
+Image_9_jpg.rf.ca734c79ad76606c1f9fbfa31b266ac9.jpg,mango,banana,0.7544
+Image_9_jpg.rf.e3fb2e1d7dbbc965766f7acff5499c34.jpg,orange,lemon,0.8703
+Image_9_jpg.rf.eebea51e8e47685c8ef6aee8f27a4d98.jpg,eggplant,tomato,0.9317

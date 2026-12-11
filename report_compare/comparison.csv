@@ -1,0 +1,18 @@
+,MobileNetV2,yolov8s-detect
+Số lớp,33,33
+Số ảnh test,326,326
+Accuracy,0.9539877300613497,0.9202453987730062
+Precision (macro),0.9590431542584652,0.94914294459749
+Recall (macro),0.9511828814460394,0.9195463405989721
+F1 (macro),0.9530876359049734,0.9287724445846159
+F1 (weighted),0.9540438406554097,0.9281843728759058
+Số ảnh sai,15,26
+mAP50 (box),,0.8459198972718927
+mAP50-95 (box),,0.7471015077830029
+Số tham số (triệu),2.266,11.148
+Kích thước file trọng số (MB),9.31,22.55
+Kích thước ảnh vào,256,640
+Inference GPU (ms/ảnh),5.385408401489258,11.88903596058949
+Thời gian train (phút),14.14,90.82
+Số epoch đã chạy,33,72
+GPU,Tesla T4,Tesla T4

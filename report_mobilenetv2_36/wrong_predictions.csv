@@ -1,0 +1,42 @@
+file,true,predicted,confidence
+test/apple/Image_5_jpg.rf.eab03f6326588cad96c940d68668954d.jpg,apple,capsicum,0.2599
+test/apple/Image_8_jpg.rf.3b652d60e5265d658a26589ccd0dc2bc.jpg,apple,pomegranate,0.6602
+test/banana/Image_2_jpg.rf.84884288347f4b882d3d6a4563ec5578.jpg,banana,orange,0.1924
+test/banana/Image_9_jpg.rf.378b65dbde78ed74ff5298ed8b98710f.jpg,banana,lemon,0.186
+test/bell pepper/Image_10_jpg.rf.38664a0a26994a62e461a6920b3cd3e1.jpg,bell pepper,capsicum,0.3923
+test/capsicum/Image_2_jpg.rf.8998190ed7c39b8f882431b791bb8d29.jpg,capsicum,bell pepper,0.6944
+test/capsicum/Image_4_jpg.rf.b1c5704878626b6e75256a6157f7e957.jpg,capsicum,bell pepper,0.5405
+test/capsicum/Image_5_jpg.rf.7250abcd117c110b6f8e37f6ae5914f3.jpg,capsicum,bell pepper,0.7965
+test/capsicum/Image_6_jpg.rf.10f0fd8eedd06b9e46a48f78c76fbc93.jpg,capsicum,bell pepper,0.432
+test/capsicum/Image_7_jpg.rf.ab8e7aabf5ebe15a2d171a914f6936ac.jpg,capsicum,bell pepper,0.7077
+test/capsicum/Image_8_jpg.rf.ac6fedbebeceae949d28b50ba762109b.jpg,capsicum,bell pepper,0.6049
+test/capsicum/Image_9_jpg.rf.67c817513d1cfdd74d10ddc535ce1b64.jpg,capsicum,jalepeno,0.3932
+test/carrot/Image_4_png.rf.136f23f4c9faf0e615ef601442daab0a.jpg,carrot,orange,0.2332
+test/chilli pepper/Image_10_jpg.rf.1e299ab720479ee9f559d93bb4d9432f.jpg,chilli pepper,jalepeno,0.4468
+test/chilli pepper/Image_1_jpeg.rf.f88346af908c39363b5f44dd7740338e.jpg,chilli pepper,jalepeno,0.2794
+test/chilli pepper/Image_3_jpg.rf.3372bb71a12c8554a87ca59b1f5cfa7a.jpg,chilli pepper,bell pepper,0.4879
+test/chilli pepper/Image_3_jpg.rf.ccb0bb6e9b998af376a96c28081775df.jpg,chilli pepper,jalepeno,0.5911
+test/chilli pepper/Image_5_jpg.rf.d1de214ac361a50bf696d6e4212f0def.jpg,chilli pepper,jalepeno,0.5838
+test/chilli pepper/Image_6_jpeg.rf.62aff9025b99ca36d9fc7df9b22f13cf.jpg,chilli pepper,bell pepper,0.2105
+test/chilli pepper/Image_7_jpg.rf.127d4a0902f6a3cabc3fafba1d5c96e7.jpg,chilli pepper,jalepeno,0.7839
+test/corn/Image_10_jpg.rf.45ebd29ebf8371aecbf5ce2e6d961dc3.jpg,corn,sweetcorn,0.8478
+test/corn/Image_1_jpg.rf.e57327d83e50d4da2ec2ef6cf64defb7.jpg,corn,sweetcorn,0.6813
+test/corn/Image_1_jpg.rf.e8d44b37d4b9060d34c6dc834214b2ef.jpg,corn,sweetcorn,0.5745
+test/corn/Image_2_jpg.rf.1368a71dc272bebb93e77581e362d131.jpg,corn,sweetcorn,0.6606
+test/corn/Image_2_jpg.rf.17731078098142b218872e7469399fb6.jpg,corn,sweetcorn,0.884
+test/corn/Image_3_jpg.rf.34d56ce3c9a1c92af7105b7336d47802.jpg,corn,sweetcorn,0.7902
+test/corn/Image_3_jpg.rf.d332ba0d7863397471247bad697238af.jpg,corn,sweetcorn,0.5372
+test/corn/Image_4_jpg.rf.8d249818ac5835048541b17cc6ee50cd.jpg,corn,sweetcorn,0.9571
+test/corn/Image_4_jpg.rf.ca733822bf28ac3a91267041d7a98886.jpg,corn,sweetcorn,0.8857
+test/corn/Image_5_jpg.rf.c9346b828d7550f62e8bae80a7039ae9.jpg,corn,sweetcorn,0.674
+test/corn/Image_6_jpg.rf.1326e44df3d4fde364a59875c7560d83.jpg,corn,sweetcorn,0.9178
+test/corn/Image_6_jpg.rf.e56c29dd427ff70fd8f184b1fcbc3926.jpg,corn,sweetcorn,0.7515
+test/corn/Image_7_jpg.rf.ac17c0f2037b02f951b2b60d807ae840.jpg,corn,sweetcorn,0.7377
+test/corn/Image_8_jpg.rf.51f538251de2616849060b5bbfa86d30.jpg,corn,sweetcorn,0.7391
+test/corn/Image_8_jpg.rf.ea5f2933f892335a71ab572a6f275200.jpg,corn,sweetcorn,0.8382
+test/corn/Image_9_jpg.rf.8a731b24e70bacaab09c30295dd7def7.jpg,corn,sweetcorn,0.7005
+test/paprika/Image_5_jpg.rf.a3c8198cbb602eb5ff889fe4b3bb1604.jpg,paprika,capsicum,0.3225
+test/paprika/Image_6_jpg.rf.e1210fde9880fb9125332518205e8219.jpg,paprika,bell pepper,0.3754
+test/potato/Image_2_jpg.rf.33f9b34bc3141f1a0cafa6c02305c95b.jpg,potato,apple,0.4134
+test/potato/Image_8_jpg.rf.6b9dc77d201dbda3be16c176a421a60b.jpg,potato,apple,0.2285
+test/potato/Image_9_jpg.rf.d11636db62a11fb98b03bd0d0182f9d4.jpg,potato,sweetpotato,0.6996

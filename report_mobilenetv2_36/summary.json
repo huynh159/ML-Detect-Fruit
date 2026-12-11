@@ -1,0 +1,198 @@
+{
+  "model": "MobileNetV2",
+  "created": "2026-12-02T03:46:05",
+  "config": {
+    "SEED": 42,
+    "IMG_SIZE": 256,
+    "BATCH_SIZE": 64,
+    "EPOCHS_HEAD": 3,
+    "EPOCHS_FT": 40,
+    "WARMUP_EP": 2,
+    "LR_HEAD": 0.001,
+    "LR_BACKBONE": 0.0002,
+    "WEIGHT_DECAY": 0.01,
+    "LABEL_SMOOTH": 0.1,
+    "MIX_PROB": 0.5,
+    "MIXUP_ALPHA": 0.2,
+    "CUTMIX_ALPHA": 1.0,
+    "EMA_DECAY": 0.998,
+    "PATIENCE": 10,
+    "optimizer": "AdamW",
+    "scheduler": "linear warmup + cosine (per step)",
+    "amp": true,
+    "pretrained": "ImageNet (IMAGENET1K_V2)",
+    "tta": "center crop + hflip + full frame"
+  },
+  "environment": {
+    "device": "Tesla T4",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130"
+  },
+  "dataset": {
+    "root": "/kaggle/input/datasets/huynhlc/dataset-mobilenet-v2/dataset_mobilenetv2",
+    "num_classes": 36,
+    "classes": [
+      "apple",
+      "banana",
+      "beetroot",
+      "bell pepper",
+      "cabbage",
+      "capsicum",
+      "carrot",
+      "cauliflower",
+      "chilli pepper",
+      "corn",
+      "cucumber",
+      "eggplant",
+      "garlic",
+      "ginger",
+      "grapes",
+      "jalepeno",
+      "kiwi",
+      "lemon",
+      "lettuce",
+      "mango",
+      "onion",
+      "orange",
+      "paprika",
+      "pear",
+      "peas",
+      "pineapple",
+      "pomegranate",
+      "potato",
+      "raddish",
+      "soy beans",
+      "spinach",
+      "sweetcorn",
+      "sweetpotato",
+      "tomato",
+      "turnip",
+      "watermelon"
+    ],
+    "images": {
+      "train": 5280,
+      "valid": 319,
+      "test": 326
+    },
+    "per_class_min_max": {
+      "train": [
+        116,
+        180
+      ],
+      "valid": [
+        7,
+        10
+      ],
+      "test": [
+        0,
+        18
+      ]
+    },
+    "empty_classes": {
+      "train": [],
+      "valid": [],
+      "test": [
+        "sweetcorn"
+      ]
+    }
+  },
+  "model_info": {
+    "architecture": "torchvision mobilenet_v2 + Dropout(0.3) + Linear",
+    "params_M": 2.27,
+    "weights_file_MB": 9.33
+  },
+  "training": {
+    "epochs_run": 19,
+    "best_epoch": 9,
+    "best_weights": "model",
+    "best_val_acc": 0.896551724137931,
+    "best_val_loss": 1.0057410154970463,
+    "train_time_min": 8.76,
+    "avg_epoch_time_s": 27.6
+  },
+  "test": {
+    "num_images": 326,
+    "num_classes_present": 35,
+    "no_tta": {
+      "accuracy": 0.8742331288343558,
+      "precision_macro": 0.9197077922077922,
+      "recall_macro": 0.8933455433455434,
+      "f1_macro": 0.8865753669889008,
+      "f1_weighted": 0.8759492673401295
+    },
+    "tta": {
+      "accuracy": 0.8742331288343558,
+      "precision_macro": 0.9197077922077922,
+      "recall_macro": 0.8933455433455434,
+      "f1_macro": 0.8865753669889008,
+      "f1_weighted": 0.8759492673401295
+    },
+    "top3_accuracy_tta": 0.9754601226993865,
+    "accuracy_merged_ambiguous_pairs_tta": 0.9601226993865031,
+    "merged_pairs": [
+      "corn/sweetcorn",
+      "chilli pepper/jalepeno",
+      "capsicum/bell pepper"
+    ],
+    "num_wrong_tta": 41,
+    "top_confused_pairs": [
+      {
+        "true": "corn",
+        "predicted": "sweetcorn",
+        "count": 16
+      },
+      {
+        "true": "capsicum",
+        "predicted": "bell pepper",
+        "count": 6
+      },
+      {
+        "true": "chilli pepper",
+        "predicted": "jalepeno",
+        "count": 5
+      },
+      {
+        "true": "potato",
+        "predicted": "apple",
+        "count": 2
+      },
+      {
+        "true": "chilli pepper",
+        "predicted": "bell pepper",
+        "count": 2
+      },
+      {
+        "true": "apple",
+        "predicted": "pomegranate",
+        "count": 1
+      },
+      {
+        "true": "apple",
+        "predicted": "capsicum",
+        "count": 1
+      },
+      {
+        "true": "capsicum",
+        "predicted": "jalepeno",
+        "count": 1
+      },
+      {
+        "true": "bell pepper",
+        "predicted": "capsicum",
+        "count": 1
+      },
+      {
+        "true": "banana",
+        "predicted": "orange",
+        "count": 1
+      }
+    ]
+  },
+  "speed": {
+    "gpu_ms_per_img": 5.107989311218262,
+    "cpu_ms_per_img": 28.0735445022583,
+    "batch": 1,
+    "input_size": 256
+  }
+}
